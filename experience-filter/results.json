@@ -1,0 +1,560 @@
+{
+  "confirm": {
+    "question": "We read 0 years of paid experience. Correct?",
+    "years": 0
+  },
+  "slack": 1,
+  "summary": {
+    "experienceFails": 11,
+    "removed": 6,
+    "gettable": 28,
+    "wronglyRemoved": 0,
+    "unknown": 18
+  },
+  "jobs": [
+    {
+      "matchId": "BBLANq5i",
+      "title": "Backend AI Engineer",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "known",
+        "minYears": 1,
+        "source": "years",
+        "quote": "stAPI services Screens for: - 1-2 years Python experience - FastAPI a"
+      },
+      "decision": "kept"
+    },
+    {
+      "matchId": "cL4wnkPq",
+      "title": "ML Engineer",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "unknown"
+      },
+      "decision": "kept_unknown"
+    },
+    {
+      "matchId": "XSxXI8lE",
+      "title": "Programmer/Analyst",
+      "experienceFail": false,
+      "gettable": false,
+      "requirement": {
+        "kind": "unknown"
+      },
+      "decision": "kept_unknown"
+    },
+    {
+      "matchId": "u0yBlR9O",
+      "title": "IT Engineer,Software,Entry",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "known",
+        "minYears": 0,
+        "source": "title",
+        "quote": "IT Engineer,Software,Entry"
+      },
+      "decision": "kept"
+    },
+    {
+      "matchId": "RQubUEIx",
+      "title": "Entry-Level IT Engineer, Software",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "known",
+        "minYears": 0,
+        "source": "fresher",
+        "quote": "Entry-Level IT Engineer, Software Builds"
+      },
+      "decision": "kept"
+    },
+    {
+      "matchId": "k05JCWqR",
+      "title": "Software Engineer (L1)",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "unknown"
+      },
+      "decision": "kept_unknown"
+    },
+    {
+      "matchId": "gBtvAeQZ",
+      "title": "Software Engineer",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "known",
+        "minYears": 0,
+        "source": "fresher",
+        "quote": "rgaon (hybrid) • 🎓 0–1 year (freshers welcome) • 👩 💻 5 openingsTh"
+      },
+      "decision": "kept"
+    },
+    {
+      "matchId": "hD0PcdkP",
+      "title": "Associate Software Engineer",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "unknown"
+      },
+      "decision": "kept_unknown"
+    },
+    {
+      "matchId": "HhCeOsWu",
+      "title": "Software Engineer - Backend",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "known",
+        "minYears": 1,
+        "source": "years",
+        "quote": "tform services Screens for: - 1-2 years backend experience - Java or"
+      },
+      "decision": "kept"
+    },
+    {
+      "matchId": "rteiueML",
+      "title": "Software Engineer (SDE - 1)",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "known",
+        "minYears": 0,
+        "source": "years",
+        "quote": "-system issues Screens for: - 0-1 years or projects - Computer Scienc"
+      },
+      "decision": "kept"
+    },
+    {
+      "matchId": "a15axGxc",
+      "title": "Thrivia - Founding Software Engineering Internship",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "known",
+        "minYears": 0,
+        "source": "title",
+        "quote": "Thrivia - Founding Software Engineering Internship"
+      },
+      "decision": "kept"
+    },
+    {
+      "matchId": "hB2c8MhX",
+      "title": "Associate Software Developer (WFH)",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "known",
+        "minYears": 1,
+        "source": "years",
+        "quote": "customer data Screens for: - Minimum 1 year experience - Computer Science"
+      },
+      "decision": "kept"
+    },
+    {
+      "matchId": "aq1HBksB",
+      "title": "Software Development Engineer Internship",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "known",
+        "minYears": 0,
+        "source": "title",
+        "quote": "Software Development Engineer Internship"
+      },
+      "decision": "kept"
+    },
+    {
+      "matchId": "gxghN1z9",
+      "title": "Full Stack Developer – Fresher / 0–1 Year",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "known",
+        "minYears": 0,
+        "source": "fresher",
+        "quote": "Full Stack Developer – Fresher / 0–1 Year Builds full stack"
+      },
+      "decision": "kept"
+    },
+    {
+      "matchId": "qpBrNdBw",
+      "title": "Software Engineer Intern",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "known",
+        "minYears": 0,
+        "source": "title",
+        "quote": "Software Engineer Intern"
+      },
+      "decision": "kept"
+    },
+    {
+      "matchId": "EcvZ20gP",
+      "title": "Software Developer",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "unknown"
+      },
+      "decision": "kept_unknown"
+    },
+    {
+      "matchId": "tK3M93en",
+      "title": "Agentic AI - Internship (WFH)",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "known",
+        "minYears": 0,
+        "source": "title",
+        "quote": "Agentic AI - Internship (WFH)"
+      },
+      "decision": "kept"
+    },
+    {
+      "matchId": "nfvOuaZg",
+      "title": "Backend Engineer — Real-time Voice AI Platform (Remote, India)",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "unknown"
+      },
+      "decision": "kept_unknown"
+    },
+    {
+      "matchId": "6CELqpqQ",
+      "title": "AI Full Stack Developer - Internship (WFH)",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "known",
+        "minYears": 0,
+        "source": "title",
+        "quote": "AI Full Stack Developer - Internship (WFH)"
+      },
+      "decision": "kept"
+    },
+    {
+      "matchId": "smO0GiPv",
+      "title": "AI/ML Engineer - Enterprise Agentic AI",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "known",
+        "minYears": 1,
+        "source": "years",
+        "quote": "orchestration Screens for: - 1–2 years experience - Evaluation frame"
+      },
+      "decision": "kept"
+    },
+    {
+      "matchId": "bMlGNz9Q",
+      "title": "Python Developer",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "known",
+        "minYears": 1,
+        "source": "years",
+        "quote": "e and fix bugs Screens for: - 1–5 years Python experience - Data stru"
+      },
+      "decision": "kept"
+    },
+    {
+      "matchId": "mqDM01E1",
+      "title": "AI Engineer",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "known",
+        "minYears": 0,
+        "source": "fresher",
+        "quote": "lang backends Screens for: - Fresh graduate or 2–3 years - Shipped an AI"
+      },
+      "decision": "kept"
+    },
+    {
+      "matchId": "BXF9jgc0",
+      "title": "Software Development Engineer II ( AI)",
+      "experienceFail": false,
+      "gettable": false,
+      "requirement": {
+        "kind": "known",
+        "minYears": 2,
+        "source": "title",
+        "quote": "Software Development Engineer II ( AI)"
+      },
+      "decision": "dropped"
+    },
+    {
+      "matchId": "ABYV4aVL",
+      "title": "Gen AI Engineer",
+      "experienceFail": false,
+      "gettable": false,
+      "requirement": {
+        "kind": "unknown"
+      },
+      "decision": "kept_unknown"
+    },
+    {
+      "matchId": "sCMIrAk2",
+      "title": "Software Engineer",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "unknown"
+      },
+      "decision": "kept_unknown"
+    },
+    {
+      "matchId": "WO4xrAK3",
+      "title": "Java developer",
+      "experienceFail": false,
+      "gettable": false,
+      "requirement": {
+        "kind": "known",
+        "minYears": 1,
+        "source": "years",
+        "quote": "r: - CS degree or equivalent - 1+ years work experience - Java, Scala"
+      },
+      "decision": "kept"
+    },
+    {
+      "matchId": "hld2I7Di",
+      "title": "AI Engineer",
+      "experienceFail": true,
+      "gettable": false,
+      "requirement": {
+        "kind": "known",
+        "minYears": 2,
+        "source": "years",
+        "quote": "gration issues Screens for: - 2-6 years developing AI applications -"
+      },
+      "decision": "dropped"
+    },
+    {
+      "matchId": "zGtNHk2r",
+      "title": "Associate Fullstack Developer",
+      "experienceFail": true,
+      "gettable": false,
+      "requirement": {
+        "kind": "known",
+        "minYears": 2,
+        "source": "years",
+        "quote": "d applications Screens for: - 2-5 years with Bachelor's - Strong Pyth"
+      },
+      "decision": "dropped"
+    },
+    {
+      "matchId": "rKE6NDqj",
+      "title": "Fullstack Developer",
+      "experienceFail": true,
+      "gettable": false,
+      "requirement": {
+        "kind": "unknown"
+      },
+      "decision": "kept_unknown"
+    },
+    {
+      "matchId": "U0xv9am7",
+      "title": "Full Stack Software Engineer - Postgres",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "unknown"
+      },
+      "decision": "kept_unknown"
+    },
+    {
+      "matchId": "nquedn4y",
+      "title": "AI / ML Engineer",
+      "experienceFail": true,
+      "gettable": false,
+      "requirement": {
+        "kind": "unknown"
+      },
+      "decision": "kept_unknown"
+    },
+    {
+      "matchId": "uY14sDbj",
+      "title": "Applied AI Engineer, Enterprise AI",
+      "experienceFail": true,
+      "gettable": false,
+      "requirement": {
+        "kind": "unknown"
+      },
+      "decision": "kept_unknown"
+    },
+    {
+      "matchId": "ncRzJj3t",
+      "title": "SWE Bench Engineer - C++",
+      "experienceFail": true,
+      "gettable": false,
+      "requirement": {
+        "kind": "known",
+        "minYears": 2,
+        "source": "years",
+        "quote": "gineering work Screens for: - 2+ years overall experience - Strong C"
+      },
+      "decision": "dropped"
+    },
+    {
+      "matchId": "XAH3GxDk",
+      "title": "Software Engineer 3 - Enterprise Architecture",
+      "experienceFail": true,
+      "gettable": false,
+      "requirement": {
+        "kind": "known",
+        "minYears": 2,
+        "source": "years",
+        "quote": "sable software Screens for: - 2-5 years professional experience - Mod"
+      },
+      "decision": "dropped"
+    },
+    {
+      "matchId": "56cTTJDy",
+      "title": "Software Engineer 3",
+      "experienceFail": true,
+      "gettable": false,
+      "requirement": {
+        "kind": "known",
+        "minYears": 2,
+        "source": "years",
+        "quote": "DB migrations Screens for: - 2-5 years professional experience - Mod"
+      },
+      "decision": "dropped"
+    },
+    {
+      "matchId": "taLoxvHN",
+      "title": "System Development Engineer, UTR Tech",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "unknown"
+      },
+      "decision": "kept_unknown"
+    },
+    {
+      "matchId": "wG8AyplI",
+      "title": "Data Engineer-Data Platforms",
+      "experienceFail": false,
+      "gettable": false,
+      "requirement": {
+        "kind": "unknown"
+      },
+      "decision": "kept_unknown"
+    },
+    {
+      "matchId": "fX5wEsKJ",
+      "title": "Custom Software Engineering Lead",
+      "experienceFail": true,
+      "gettable": false,
+      "requirement": {
+        "kind": "known",
+        "minYears": 1,
+        "source": "years",
+        "quote": "ET / Golang / Java / Node.js) Minimum 1 year of experience using AI coding"
+      },
+      "decision": "kept"
+    },
+    {
+      "matchId": "iItWYUXd",
+      "title": "AI Security Engineer Trainee",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "known",
+        "minYears": 0,
+        "source": "title",
+        "quote": "AI Security Engineer Trainee"
+      },
+      "decision": "kept"
+    },
+    {
+      "matchId": "8QPQeDBg",
+      "title": "Applied AI Specialist-Cloud FullStack",
+      "experienceFail": false,
+      "gettable": false,
+      "requirement": {
+        "kind": "unknown"
+      },
+      "decision": "kept_unknown"
+    },
+    {
+      "matchId": "293eYcne",
+      "title": "Data Scientist- Gen AI",
+      "experienceFail": false,
+      "gettable": false,
+      "requirement": {
+        "kind": "unknown"
+      },
+      "decision": "kept_unknown"
+    },
+    {
+      "matchId": "R1GBthj3",
+      "title": "S&C Global Network - AI - Healthcare CCAI -Analyst",
+      "experienceFail": true,
+      "gettable": false,
+      "requirement": {
+        "kind": "unknown"
+      },
+      "decision": "kept_unknown"
+    },
+    {
+      "matchId": "g9KLDGuX",
+      "title": "SDE-2",
+      "experienceFail": true,
+      "gettable": false,
+      "requirement": {
+        "kind": "known",
+        "minYears": 3,
+        "source": "years",
+        "quote": "on performance Screens for: - 3-6 years' experience - Backend develop"
+      },
+      "decision": "dropped"
+    },
+    {
+      "matchId": "ZqLHCKbE",
+      "title": "Software Engineer",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "unknown"
+      },
+      "decision": "kept_unknown"
+    },
+    {
+      "matchId": "P5cJer27",
+      "title": "Full - Stack Developer",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "known",
+        "minYears": 1,
+        "source": "years",
+        "quote": "act components Screens for: - 1+ year production JavaScript/TypeScr"
+      },
+      "decision": "kept"
+    },
+    {
+      "matchId": "XSnNEfIF",
+      "title": "SDE 1 – Backend (Gurgaon)",
+      "experienceFail": false,
+      "gettable": true,
+      "requirement": {
+        "kind": "known",
+        "minYears": 1,
+        "source": "years",
+        "quote": "ith Operations Screens for: - 1–2 years backend experience - Python o"
+      },
+      "decision": "kept"
+    }
+  ]
+}
